@@ -18,3 +18,12 @@
 |12|Machine should work on AC or DC|AC|Yes|||
 |13|How many objects do the robot pick and place at a time|1 per cycle|||Yes|
 
+**1.2Basic Survey and Requirements**
+
+Table 2:Observation from literature survey
+
+|sl no|Observation from surveys|Requirements|
+|-----|------------------------|------------|
+|1|Weight of machine|It should be easy to carry|
+|2|Cost|Machine should not exceed minimum budget i.e.3500|
+|3|Number of objects to be pick and place at a time|1 object per cycle|
