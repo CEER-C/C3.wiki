@@ -6,38 +6,38 @@ calculations
         =43.988cm
     mass=volume*density
         =43.988*1.18
-        =51.9 g/cm^3
+        =51.9 g
 # for square
     TSA = area*thickness
         =400*20
-        =80000*1.18
-        =9440 g/cm^3
+        =8000*1.18
+        =94.40 cm^2
 # for rectangle
      TSA=l*b
         =45*15
         =10.12 cm^2
     mass=v*d
         =10.12*1.18
-        =11.94 g/cm^3
+        =11.94 g
 # For Rod Base 1
      TSA=(2*l*w)+(2*l*h)+(2*h*w)
         =(2*20*20)+(2*20*20)+(2*20*20)
         =800+800+800
-        =2400 cm^3
+        =24.00 cm^2
    mass =v*d
-        =2400*1.18
-        =2832 g/cm^3
+        =24.00*1.18
+        =28.32 g
 # For Rod Base 2
     TSA1=20*15*15
-        =4500
-    mass=4500*1.9
-        =8550
+        =45.00 cm^2
+    mass=45.00*1.9
+        =85.50 g
     TSA2=20*25*20
-        =10000
-   mass2=10000*1.9
-        =19000
+        =10.000 cm^2
+   mass2=10.000*1.9
+        =19.000 g
 #Total Mass of rod base 2
-    mass=27550
+    mass=27.550 g
 #Total mass
      t.m=15200+19228+4560+27550
         =66.5grams(approx)
